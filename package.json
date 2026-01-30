@@ -1,0 +1,17 @@
+{
+  "name": "vibe-code-google-apps",
+  "version": "1.0.0",
+  "description": "Google Apps Script project template",
+  "scripts": {
+    "push": "clasp push",
+    "pull": "clasp pull",
+    "watch": "clasp push --watch",
+    "open": "clasp open",
+    "deploy": "clasp deploy",
+    "logs": "clasp logs",
+    "status": "clasp status"
+  },
+  "devDependencies": {
+    "@google/clasp": "^2.4.2"
+  }
+}

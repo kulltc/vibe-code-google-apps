@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base target="_top">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <?!= include('includes/Styles') ?>
+</head>
+<body>
+  <div class="container">
+    <h1>Welcome</h1>
+    <p>Your Google Apps Script web app is ready.</p>
+
+    <button class="btn btn-primary" onclick="handleClick()">
+      Get Started
+    </button>
+
+    <div id="output"></div>
+  </div>
+
+  <?!= include('includes/Common') ?>
+
+  <script>
+    async function handleClick() {
+      try {
+        const email = await callServer('getCurrentUserEmail');
+        $('output').innerHTML = `<p>Hello, ${email}!</p>`;
+        showToast('Success!', 'success');
+      } catch (error) {
+        showToast('Error: ' + error.message, 'error');
+      }
+    }
+  </script>
+</body>
+</html>

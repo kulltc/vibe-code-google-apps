@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Clasp credentials (contains sensitive tokens)
+.clasprc.json
+
+# Claude Code
+.claude/
+
+# Editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
